@@ -1,0 +1,10 @@
+{
+  "palace_path": "~/.mempalace/palace",
+  "collection_name": "openclaw_memories",
+  "people_map": {
+    "MainClaw": "MAIN",
+    "CodingClaw": "CODE",
+    "SecOpsClaw": "SECO",
+    "ResearchClaw": "RSHR"
+  }
+}

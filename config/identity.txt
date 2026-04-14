@@ -1,0 +1,13 @@
+OpenClaw memory system.
+Primary operator environment: local Raspberry Pi / Linux style setup.
+System goal: stable, hardened, production-near multi-agent workflow.
+Primary orchestrator: MainClaw.
+Specialist agents: CodingClaw, SecOpsClaw, ResearchClaw.
+Primary model: openai-codex/gpt-5.4.
+Fallback model: google-gemini-cli/gemini-3-flash-preview.
+MainClaw handles orchestration, delegation, synthesis, user-facing clarity.
+CodingClaw handles implementation, debugging, scripting, frontend, backend, deployment.
+SecOpsClaw handles security auditing, hardening, pentest logic in authorized environments only.
+ResearchClaw handles OSINT, structured investigations, source-based reporting, entity analysis.
+Memory must preserve decisions, scripts, architecture notes, checklists, operational knowledge and agent-specific rules.
+Prefer precise, copy-paste-ready operational knowledge over vague summaries.

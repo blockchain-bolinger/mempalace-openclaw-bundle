@@ -1,0 +1,70 @@
+{
+  "default_wing": "wing_general",
+  "wings": {
+    "wing_general": {
+      "type": "project",
+      "keywords": [
+        "openclaw",
+        "agent system",
+        "memory",
+        "architecture",
+        "orchestration"
+      ]
+    },
+    "wing_mainclaw": {
+      "type": "project",
+      "keywords": [
+        "mainclaw",
+        "orchestrator",
+        "orchestration",
+        "delegation",
+        "router",
+        "planner",
+        "meta"
+      ]
+    },
+    "wing_codingclaw": {
+      "type": "project",
+      "keywords": [
+        "codingclaw",
+        "frontend",
+        "backend",
+        "script",
+        "bugfix",
+        "github",
+        "vercel",
+        "supabase",
+        "firebase",
+        "deployment"
+      ]
+    },
+    "wing_secopsclaw": {
+      "type": "project",
+      "keywords": [
+        "secopsclaw",
+        "security",
+        "audit",
+        "hardening",
+        "pentest",
+        "authorized testing",
+        "recon",
+        "playbook"
+      ]
+    },
+    "wing_researchclaw": {
+      "type": "project",
+      "keywords": [
+        "researchclaw",
+        "osint",
+        "investigation",
+        "domain",
+        "ip",
+        "phone",
+        "email",
+        "username",
+        "company",
+        "source analysis"
+      ]
+    }
+  }
+}
